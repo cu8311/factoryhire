@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FactoryHire – Skilled workforce for manufacturers</title>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#14202e;--mut:#5a6878;--blue:#1f5f8b;--blue2:#16466a;--or:#f27a1a;--line:#dde4ec;--tint:#e9f1f8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e151d;--card:#16212c;--ink:#eaf0f6;--mut:#9fb0c1;--blue:#5aa5d6;--blue2:#7fbbe3;--line:#26364a;--tint:#14283a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e151d;--card:#16212c;--ink:#eaf0f6;--mut:#9fb0c1;--blue:#5aa5d6;--blue2:#7fbbe3;--line:#26364a;--tint:#14283a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.5px;color:var(--blue)}.logo b{color:var(--or)}
+.btn{display:inline-block;background:var(--or);color:#fff;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.o{background:transparent;color:var(--blue);border:2px solid var(--blue)}
+.hero{padding:48px 0 56px}
+.tag{display:inline-block;background:var(--tint);color:var(--blue);padding:5px 12px;border-radius:99px;font-size:13px;font-weight:700}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:16px 0;letter-spacing:-1px}
+h1 em{font-style:normal;color:var(--or)}
+.lead{font-size:19px;color:var(--mut);max-width:640px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:40px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:26px;color:var(--blue)}.stat span{color:var(--mut);font-size:14px}
+section{padding:52px 0}section.alt{background:var(--card);border-block:1px solid var(--line)}
+h2{font-size:clamp(26px,4vw,36px);margin:0 0 8px;letter-spacing:-.5px}.sub{color:var(--mut);margin:0 0 28px;max-width:660px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+section.alt .card{background:var(--bg)}
+.card h3{margin:10px 0 6px}.card p{margin:0;color:var(--mut)}
+.ic{width:42px;height:42px;border-radius:10px;background:var(--tint);color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:18px}
+.pill{font-size:12px;font-weight:700;color:var(--or);text-transform:uppercase;letter-spacing:.6px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{background:var(--tint);color:var(--blue2)}td:last-child,th:last-child{color:var(--ink)}
+td:nth-child(2){color:var(--mut)}tr:last-child td{border-bottom:0}
+.ok{color:#1b9a55;font-weight:700}.no{color:#d64545;font-weight:700}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{position:relative;padding:22px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;margin-bottom:10px}
+.step h3{margin:0 0 4px}.step p{margin:0;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--tint);color:var(--blue2);padding:7px 14px;border-radius:99px;font-weight:600;font-size:14px}
+.band{background:var(--blue2);color:#fff;border-radius:18px;padding:34px;display:grid;gap:16px}
+.band h2{color:#fff}.band p{margin:0;opacity:.88}
+.f{display:grid;gap:12px;max-width:560px}
+.f input,.f select,.f textarea{width:100%;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
+footer{padding:30px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><div class="logo">Factory<b>Hire</b></div><a class="btn" href="#order">Hire workers</a></nav>
+<div class="hero">
+<span class="tag">Built for Indian manufacturers</span>
+<h1>Your machines shouldn’t sit idle for lack of <em>skilled hands.</em></h1>
+<p class="lead">FactoryHire gives manufacturers the workforce job portals can’t: skilled mechanical talent and machine operators, matched by AI, or ordered and delivered to your doorstep. Backed by tie-ups with skill training institutes.</p>
+<div class="cta"><a class="btn" href="#order">Get workers</a><a class="btn o" href="#different">Why we’re different</a></div>
+<div class="stats">
+<div class="stat"><b>Tie-ups</b><span>with skill training institutes</span></div>
+<div class="stat"><b>2 ways</b><span>AI match or place an order</span></div>
+<div class="stat"><b>AI</b><span>resume-to-job matchmaking</span></div>
+<div class="stat"><b>Doorstep</b><span>order and we deliver</span></div>
+</div>
+</div>
+</div>
+
+<section class="alt" id="different"><div class="w">
+<h2>Why not Apna or other job portals?</h2>
+<p class="sub">General portals are built for office and white-collar roles. Factory floors need a different pipeline.</p>
+<div class="tw"><table>
+<tr><th></th><th>Apna &amp; job portals</th><th>FactoryHire</th></tr>
+<tr><td>Helpers &amp; machine operators</td><td><span class="no">Scattered, unverified</span></td><td><span class="ok">Matched by AI or supplied on order</span></td></tr>
+<tr><td>Workers without smartphones</td><td><span class="no">Can’t be reached</span></td><td><span class="ok">Order placed, we deliver</span></td></tr>
+<tr><td>Diploma / BTech mechanical</td><td><span class="no">Hard to find, mixed quality</span></td><td><span class="ok">Skill-matched from institutes</span></td></tr>
+<tr><td>Hiring effort for MSMEs</td><td><span class="no">You screen hundreds of CVs</span></td><td><span class="ok">We shortlist for you</span></td></tr>
+<tr><td>Bulk requirement (e.g. 100 people)</td><td><span class="no">Post and hope</span></td><td><span class="ok">Fulfilled by pooling institutes</span></td></tr>
+<tr><td>Skills gap</td><td><span class="no">Not addressed</span></td><td><span class="ok">Matched to real machine skills</span></td></tr>
+</table></div>
+</div></section>
+
+<section><div class="w">
+<h2>Two ways to hire, backed by skill institutes</h2>
+<p class="sub">Match through AI, or just place an order. Your choice, for every role.</p>
+<div class="grid">
+<div class="card"><div class="ic">AI</div><span class="pill">AI matchmaking</span><h3>Mechanical, diploma &amp; other jobs</h3><p>Candidates build a profile and our AI matches them to your openings by machine, tool and experience. Works for engineers, diploma holders, and operators too.</p></div>
+<div class="card"><div class="ic">O</div><span class="pill">Place an order</span><h3>We deliver to your door</h3><p>Many shop-floor workers don’t have mobiles. Tell us the role and headcount, and we deliver helpers and operators to your factory.</p></div>
+<div class="card"><div class="ic">T</div><span class="pill">Skill institute tie-ups</span><h3>Trained, job-ready people</h3><p>We partner with skill training institutes so candidates arrive with real machine skills, not just certificates.</p></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2>How it works</h2>
+<p class="sub">No HR department needed.</p>
+<div class="steps">
+<div class="step"><h3>Share your need</h3><p>Role, skills, headcount, location, start date.</p></div>
+<div class="step"><h3>We match or source</h3><p>AI matches profiles, or we source from our network and partner institutes.</p></div>
+<div class="step"><h3>Shortlist &amp; interview</h3><p>You meet pre-screened people only.</p></div>
+<div class="step"><h3>Delivered to your door</h3><p>Workers arrive at your factory, ready to work.</p></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<h2>Roles we fill</h2>
+<p class="sub">From the shop floor to the design desk.</p>
+<div class="chips"><span>Helper</span><span>Power Press Operator</span><span>Lathe Operator</span><span>Pressman</span><span>Foreman</span><span>Nut Cutting Operator</span><span>Adda Operator</span><span>CNC Operator</span><span>Hammer Forging Operator</span><span>Mechanical Engineer</span><span>Diploma Mechanical</span><span>Other roles</span></div>
+</div></section>
+
+<section class="alt"><div class="w">
+<div class="band">
+<h2>A community for mechanical engineers</h2>
+<p>Mechanical engineers keep industry running and deserve respect for it. Beyond jobs, FactoryHire is building networking, mentorship, weekly skill trainings and an online learning platform.</p>
+<div><a class="btn" href="#order">Join as a candidate</a></div>
+</div>
+</div></section>
+
+<section id="order"><div class="w">
+<h2>Place your order</h2>
+<p class="sub">Tell us what you need and we’ll reply with a plan.</p>
+<div class="f">
+<input id="co" placeholder="Company name">
+<input id="ph" placeholder="Phone / WhatsApp">
+<select id="ty"><option>AI matchmaking (mechanical / diploma / other)</option><option>Place an order: helpers</option><option>Place an order: operators / foreman</option></select>
+<textarea id="nd" rows="3" placeholder="Roles and number of people needed"></textarea>
+<button class="btn" id="go" type="button">Send request</button>
+<a class="btn o" href="https://wa.me/919041029969?text=Hi%20FactoryHire%2C%20I%20need%20workers">WhatsApp us</a>
+</div>
+</div></section>
+
+<footer><div class="w">© FactoryHire · Connecting skilled hands to industry · 9041029969 · divishgupta81@gmail.com</div></footer>
+
+<script>
+document.getElementById('go').addEventListener('click',function(){
+var g=function(i){return document.getElementById(i).value};
+var b='Company: '+g('co')+'\nPhone: '+g('ph')+'\nType: '+g('ty')+'\nNeed: '+g('nd');
+location.href='mailto:divishgupta81@gmail.com?subject='+encodeURIComponent('Hiring request')+'&body='+encodeURIComponent(b);
+});
+</script>
+</body>
+</html>
